@@ -1,0 +1,18 @@
+
+
+
+
+.success{
+    color: green;
+    font-weight: bold;
+}
+
+.error{
+    color: red;
+    font-weight: bold;
+}
+
+.warning{
+    color: orange;
+    font-weight: bold;
+}

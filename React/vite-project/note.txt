@@ -1,0 +1,4 @@
+React consider Tag as data
+we can store and return Tag
+function can return only one Tag
+use {} inside tag to perform js operations(+,-,... variable call, )
